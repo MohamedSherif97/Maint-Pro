@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- MaintPro ---
+# بيانات العملاء
+maintpro.db
+*.db
+data/
+*.db-journal
+*.db-wal
+
+# مرفقات ونسخ
+backups/
+visit_photos/
+signatures/
+*.pdf
+
+# بايثون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# أسرار وأدوات محلية
+.env
+gemini_key.txt
+cloudflared
+cloudflared.exe
